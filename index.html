@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wordly - Interactive Dictionary</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>📚 Wordly Dictionary</h1>
+            <p class="subtitle">Your interactive language learning companion</p>
+        </header>
+
+        <main>
+            <section class="search-section">
+                <form id="search-form" aria-label="Word search form">
+                    <div class="search-container">
+                        <input 
+                            type="text" 
+                            id="word-input" 
+                            placeholder="Enter a word to search..." 
+                            aria-label="Word input"
+                            autocomplete="off"
+                        >
+                        <button type="submit" id="search-btn" aria-label="Search for word">
+                            <span>🔍</span> Search
+                        </button>
+                    </div>
+                </form>
+            </section>
+
+            <section id="results-section" class="results-section" aria-live="polite" aria-atomic="true">
+                <!-- Results will be dynamically inserted here -->
+                <div class="welcome-message">
+                    <p>👋 Welcome to Wordly Dictionary!</p>
+                    <p>Start by searching for a word above.</p>
+                </div>
+            </section>
+
+            <section class="favorites-section" id="favorites-section">
+                <h2>⭐ Favorite Words</h2>
+                <div id="favorites-list" class="favorites-list">
+                    <p class="empty-favorites">No favorites yet. Save words by clicking the star icon!</p>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <p>Powered by <a href="https://dictionaryapi.dev/" target="_blank" rel="noopener noreferrer">Free Dictionary API</a></p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
